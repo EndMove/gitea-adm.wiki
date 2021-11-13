@@ -1,1 +1,1 @@
-Welcome to the gitea-adm wiki!
+Need help ? Go to the [HelpCenter](https://github.com/EndMove/gitea-adm/wiki/HelpCenter)
